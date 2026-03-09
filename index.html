@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Raouf Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#000;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#00ff88;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#00ff88;
+}
+
+/* Home */
+
+.home{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+flex-direction:column;
+}
+
+.home h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.home span{
+color:#00ff88;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+border:2px solid #00ff88;
+background:transparent;
+color:#00ff88;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+background:#00ff88;
+color:black;
+}
+
+/* About */
+
+.about{
+padding:80px 10%;
+display:flex;
+align-items:center;
+gap:40px;
+}
+
+.img-box{
+width:300px;
+height:300px;
+border:2px dashed #00ff88;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#00ff88;
+}
+
+.about-text h2{
+margin-bottom:15px;
+color:#00ff88;
+}
+
+/* Sections */
+
+section{
+padding:80px 10%;
+}
+
+h2.section-title{
+color:#00ff88;
+margin-bottom:20px;
+}
+
+.skills span{
+display:inline-block;
+background:#111;
+border:1px solid #00ff88;
+padding:8px 15px;
+margin:5px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+<div class="logo">&lt;AR/&gt;</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Home -->
+
+<section class="home">
+
+<h1>Hello I'm <span>Ahmed Raouf Ahmed</span></h1>
+<p>Front-End Developer</p>
+
+<button class="btn">View My Work</button>
+
+</section>
+
+<!-- About -->
+
+<section class="about" id="about">
+
+<div class="img-box">
+Your Photo
+</div>
+
+<div class="about-text">
+<h2>About Me</h2>
+<p>
+I am a passionate developer who enjoys building modern
+and responsive websites using HTML and CSS.
+</p>
+</div>
+
+</section>
+
+<!-- Education -->
+
+<section id="education">
+
+<h2 class="section-title">Education</h2>
+<p>Computer Science Student</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>C++</span>
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<p>Coffee Shop Website</p>
+<p>Personal Portfolio</p>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<p>Email: ahmedraoufali724@gmail.com</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Ahmed Raouf Ahmed</p>
+
+</footer>
+
+</body>
+</html>
